@@ -1,0 +1,2 @@
+This app includes node.exe, the unmodified Node.js runtime, version v24.19.0.
+Copyright Node.js contributors. Its full licence, with those of the software it includes, is in NODE-LICENSE.txt.
